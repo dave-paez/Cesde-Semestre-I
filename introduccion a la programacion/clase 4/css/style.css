@@ -1,0 +1,151 @@
+#body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(90deg, #02735E, #93BF50);
+    background-size: 200% 200%;
+    border-radius: 50px;
+}
+
+a{
+    text-decoration: none;
+    color: #F2F2F2;
+}
+
+#table1{
+    width: 50%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+td,tr{
+        padding: 12px;
+        border-radius: 10px;
+}
+
+img{
+    border: 2px solid #038C65;
+    border-radius: 50px;
+}
+
+img:hover{
+    opacity: .3;
+    transition: 0.5s;
+}
+
+.nav{
+    text-align: center;
+}
+
+h1{
+    background-image: linear-gradient(#F2F2F2, #72BF3B);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color: transparent;
+    display: inline-block;
+}
+
+h2{
+    color: #F2F2F2;
+    text-align: center;
+}
+
+p{
+    color: #F2F2F2;
+    text-align: center;
+}
+
+.banner{
+    text-align: center;
+    height: auto;
+}
+
+.contacto{
+    text-align: center;
+}
+
+.mapa{
+    text-align: center;
+}
+
+.logo{
+    display: flex; 
+    align-items: center;
+    gap: 10px;
+
+}
+
+.servicios{
+    display: flex;
+    justify-content: center;
+}
+
+.galeria{
+    display: flex;
+    justify-content: center;
+}
+
+.mapa{
+    display: flex;
+    justify-content: center;
+}
+
+header{
+    display: flex; 
+    align-items: center; 
+    padding: 20px; 
+    background:linear-gradient(20deg, #038C65, #93BF50); 
+    background-size: 200% 200%;
+    border-radius: 50px; 
+    height: 80px;
+    height: auto;
+    margin: auto;
+}
+
+.menu{
+    margin-left: auto;
+    border-radius: 20px;
+            
+}
+.menu2{
+    list-style: none; 
+    display: flex; 
+    gap: 15px; 
+    padding: 0; 
+    margin: 0;
+        
+}
+.menu3{
+    text-decoration: none; 
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+    background:linear-gradient(50deg, #038C65, #72BF3B);
+    color: #F2F2F2;
+    border-color:#02735E;
+}
+
+.menu3:hover{
+    opacity: .3;
+    transition: 0.3s;
+}
+
+.parrafo{
+    text-align: justify;
+}
+
+.boton1{
+    text-align: center;
+}
+
+.boton2{
+    border-radius: 10px;
+    padding: 6px;
+    background:linear-gradient(20deg, #038C65, #72BF3B);
+    color: #F2F2F2;
+    border-color:#02735E;
+}
+
+.boton2:hover{
+    opacity: .3;
+    transition: 0.3s;
+}
+
